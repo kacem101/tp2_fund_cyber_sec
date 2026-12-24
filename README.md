@@ -72,3 +72,12 @@ Not added yet.
 | [uv.lock](uv.lock) | Locked dependencies |
 | [.python-version](.python-version) | Python version |
 | [.gitignore](.gitignore) | Git ignore rules |
+
+## Web application: CryptoLab
+
+An interactive frontend + backend for this TP, in [web/](web/) (setup and API reference in [web/README.md](web/README.md)).
+
+| Item | Path |
+|---|---|
+| Backend (FastAPI, pytest) | [web/backend](web/backend) |
+| Frontend (React + TypeScript, Vite) | [web/frontend](web/frontend) |

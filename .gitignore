@@ -11,3 +11,7 @@ wheels/
 
 *.prive
 *_private.pem
+
+# Frontend
+web/frontend/node_modules/
+web/frontend/dist/
